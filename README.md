@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # VueCounter
+=======
+# music-app
+>>>>>>> master
 
 This template should help get you started developing with Vue 3 in Vite.
 

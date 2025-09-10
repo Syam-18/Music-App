@@ -3,6 +3,10 @@
     "Vue.volar",
     "dbaeumer.vscode-eslint",
     "EditorConfig.EditorConfig",
+<<<<<<< HEAD
+=======
+    "oxc.oxc-vscode",
+>>>>>>> master
     "esbenp.prettier-vscode"
   ]
 }
